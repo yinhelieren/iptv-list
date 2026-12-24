@@ -11,8 +11,8 @@
 
 清单由内网 `iptv-clean` 服务生成：
 
-- 源服务：`http://NAS_IP:1906/`
-- 江苏移动配置档：`http://NAS_IP:1906/profiles/江苏移动IPTV.m3u`
+- 优先读取 NAS 共享文件：`\\NAS_IP\tools\iptv-clean\clean\profiles\江苏移动IPTV.m3u`
+- HTTP 兜底地址：`http://NAS_IP:1906/profiles/江苏移动IPTV.m3u`
 
 M3U 保留原始分组、EPG、回看等属性；TXT 按常见的 `分组,#genre#` 格式从 M3U 转换，频道名末尾的画质和备源标记会被清理。
 
@@ -42,6 +42,7 @@ lists/
   "key": "jiangsu-telecom",
   "enabled": true,
   "nasBase": "http://NAS_IP:1906",
+  "sourcePath": "\\\\NAS_IP\\tools\\iptv-clean\\clean\\profiles\\江苏电信IPTV.m3u",
   "profileName": "江苏电信IPTV",
   "province": "jiangsu",
   "operator": "telecom",
