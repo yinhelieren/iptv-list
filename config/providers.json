@@ -1,0 +1,17 @@
+{
+  "providers": [
+    {
+      "key": "jiangsu-mobile",
+      "enabled": true,
+      "nasBase": "http://NAS_IP:1906",
+      "sourcePath": "\\\\NAS_IP\\tools\\iptv-clean\\clean\\profiles\\江苏移动IPTV.m3u",
+      "profileName": "江苏移动IPTV",
+      "province": "jiangsu",
+      "operator": "mobile",
+      "outputDir": "lists/jiangsu/mobile",
+      "m3uFileName": "jiangsu-mobile.m3u",
+      "txtFileName": "jiangsu-mobile.txt",
+      "displayName": "江苏移动 IPTV"
+    }
+  ]
+}
