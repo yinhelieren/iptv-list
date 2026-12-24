@@ -138,7 +138,36 @@ if (-not (Test-Path -LiteralPath $ConfigPath)) {
 }
 
 $config = Get-Content -LiteralPath $ConfigPath -Raw -Encoding UTF8 | ConvertFrom-Json
-$providers = @($config.providers | Where-Object { $_.enabled -eq $true })
+$providers = @($config.providers)
+
+# 本地私有配置（包含真实 NAS 地址/共享路径）不提交到仓库；存在时按 key 覆盖模板。
+$localConfigPath = Join-Path $RepoRoot 'config\providers.local.json'
+if (Test-Path -LiteralPath $localConfigPath) {
+    $localConfig = Get-Content -LiteralPath $localConfigPath -Raw -Encoding UTF8 | ConvertFrom-Json
+    $localByKey = @{}
+    foreach ($localProvider in @($localConfig.providers)) {
+        $localByKey[$localProvider.key] = $localProvider
+    }
+
+    $merged = @()
+    foreach ($baseProvider in $providers) {
+        if ($localByKey.ContainsKey($baseProvider.key)) {
+            $merged += $localByKey[$baseProvider.key]
+        } else {
+            $merged += $baseProvider
+        }
+    }
+
+    foreach ($localProvider in @($localConfig.providers)) {
+        if (-not ($providers.key -contains $localProvider.key)) {
+            $merged += $localProvider
+        }
+    }
+
+    $providers = @($merged)
+}
+
+$providers = @($providers | Where-Object { $_.enabled -eq $true })
 if ($OnlyKey) {
     $providers = @($providers | Where-Object { $_.key -eq $OnlyKey })
 }

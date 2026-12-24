@@ -16,6 +16,8 @@
 
 M3U 保留原始分组、EPG、回看等属性；TXT 按常见的 `分组,#genre#` 格式从 M3U 转换，频道名末尾的画质和备源标记会被清理。
 
+真实 NAS 地址和共享路径只写在 `config/providers.local.json`。该文件已加入 `.gitignore`，不会提交；脚本会按 `key` 用本地配置覆盖 `config/providers.json` 中的占位值。
+
 ## 目录约定
 
 ```text
@@ -35,7 +37,7 @@ lists/
 
 ## 新增运营商或地区
 
-编辑 `config/providers.json`，增加一项：
+在 `config/providers.json` 中增加公开模板；如果需要填写真实内网地址，复制为 `config/providers.local.json` 并在其中填写：
 
 ```json
 {
