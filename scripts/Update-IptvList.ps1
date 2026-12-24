@@ -1,12 +1,15 @@
 ﻿[CmdletBinding()]
 param(
-    [string]$RepoRoot = (Split-Path $PSScriptRoot -Parent),
+    [string]$RepoRoot,
     [string]$ConfigPath,
     [string]$OnlyKey,
     [switch]$NoPush
 )
 
 $ErrorActionPreference = 'Stop'
+if (-not $RepoRoot) {
+    $RepoRoot = Split-Path $PSScriptRoot -Parent
+}
 if (-not $ConfigPath) {
     $ConfigPath = Join-Path $RepoRoot 'config\providers.json'
 }
