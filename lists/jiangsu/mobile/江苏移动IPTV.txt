@@ -1,4 +1,4 @@
-央视,#genre#
+﻿央视,#genre#
 CCTV-1,http://223.110.247.231:6610/gitv/live1/G_CCTV-1-CQ/G_CCTV-1-CQ/1.m3u8
 CCTV-1,http://ott.mobaibox.com/PLTV/3/224/3221227467/index.m3u8
 CCTV-1,http://ott.mobaibox.com/PLTV/3/224/3221228732/index.m3u8

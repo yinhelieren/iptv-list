@@ -100,3 +100,28 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\Update-IptvList.ps
 Windows 计划任务名称：`iptv-list-daily`。任务每天 00:00 运行更新脚本，执行日志位于 `logs/`。
 
 如果电脑在 00:00 处于关机或休眠状态，任务会在恢复可用后补跑。
+
+## 飞牛 NAS 自动执行
+
+适用于飞牛 fnOS。先把仓库放到共享工具目录，例如 `/vol1/<share>/tools/iptv-list`，然后复制本地配置：
+
+```bash
+cd /vol1/<share>/tools/iptv-list
+cp config/providers.local.json.example config/providers.local.json
+chmod +x scripts/run-fnos.sh scripts/update_iptv_list.py
+```
+
+在 `config/providers.local.json` 中填写本机 `iptv-clean` 生成的 M3U 路径。手动执行一次：
+
+```bash
+./scripts/run-fnos.sh
+tail -n 80 logs/update-$(date +%F).log
+```
+
+每天 `00:00` 自动执行，可写入 root 的 crontab：
+
+```cron
+0 0 * * * /vol1/<share>/tools/iptv-list/scripts/run-fnos.sh
+```
+
+首次推送如果没有 Git 凭据，可复制 `config/local.env.example` 为 `config/local.env`，填写仅授予本仓库 Contents 读写权限的 GitHub Token；`config/local.env` 不会提交。
