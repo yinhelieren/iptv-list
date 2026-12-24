@@ -2,8 +2,8 @@
 
 每日自动发布的 IPTV 频道清单。当前包含：
 
-- 江苏移动：`lists/jiangsu/mobile/jiangsu-mobile.m3u`
-- 江苏移动 TXT 版：`lists/jiangsu/mobile/jiangsu-mobile.txt`
+- 江苏移动：`lists/jiangsu/mobile/江苏移动IPTV.m3u`
+- 江苏移动 TXT 版：`lists/jiangsu/mobile/江苏移动IPTV.txt`
 
 后续可按相同结构增加江苏电信、安徽电信等清单。
 
@@ -22,15 +22,15 @@ M3U 保留原始分组、EPG、回看等属性；TXT 按常见的 `分组,#genre
 lists/
   jiangsu/
     mobile/
-      jiangsu-mobile.m3u
-      jiangsu-mobile.txt
+      江苏移动IPTV.m3u
+      江苏移动IPTV.txt
     telecom/
-      jiangsu-telecom.m3u
-      jiangsu-telecom.txt
+      江苏电信IPTV.m3u
+      江苏电信IPTV.txt
   anhui/
     telecom/
-      anhui-telecom.m3u
-      anhui-telecom.txt
+      安徽电信IPTV.m3u
+      安徽电信IPTV.txt
 ```
 
 ## 新增运营商或地区
@@ -47,8 +47,8 @@ lists/
   "province": "jiangsu",
   "operator": "telecom",
   "outputDir": "lists/jiangsu/telecom",
-  "m3uFileName": "jiangsu-telecom.m3u",
-  "txtFileName": "jiangsu-telecom.txt",
+  "m3uFileName": "江苏电信IPTV.m3u",
+  "txtFileName": "江苏电信IPTV.txt",
   "displayName": "江苏电信 IPTV"
 }
 ```

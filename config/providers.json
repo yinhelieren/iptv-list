@@ -9,8 +9,8 @@
       "province": "jiangsu",
       "operator": "mobile",
       "outputDir": "lists/jiangsu/mobile",
-      "m3uFileName": "jiangsu-mobile.m3u",
-      "txtFileName": "jiangsu-mobile.txt",
+      "m3uFileName": "江苏移动IPTV.m3u",
+      "txtFileName": "江苏移动IPTV.txt",
       "displayName": "江苏移动 IPTV"
     }
   ]
