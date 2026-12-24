@@ -7,6 +7,38 @@
 
 后续可按相同结构增加江苏电信、安徽电信等清单。
 
+## 订阅地址
+
+### 江苏移动 IPTV（M3U）
+
+主地址（GitHub Raw）：
+
+```text
+https://raw.githubusercontent.com/yinhelieren/iptv-list/main/lists/jiangsu/mobile/%E6%B1%9F%E8%8B%8F%E7%A7%BB%E5%8A%A8IPTV.m3u
+```
+
+备用地址（Fastly jsDelivr）：
+
+```text
+https://fastly.jsdelivr.net/gh/yinhelieren/iptv-list@main/lists/jiangsu/mobile/%E6%B1%9F%E8%8B%8F%E7%A7%BB%E5%8A%A8IPTV.m3u
+```
+
+### 江苏移动 IPTV（TXT）
+
+主地址（GitHub Raw）：
+
+```text
+https://raw.githubusercontent.com/yinhelieren/iptv-list/main/lists/jiangsu/mobile/%E6%B1%9F%E8%8B%8F%E7%A7%BB%E5%8A%A8IPTV.txt
+```
+
+备用地址（Fastly jsDelivr）：
+
+```text
+https://fastly.jsdelivr.net/gh/yinhelieren/iptv-list@main/lists/jiangsu/mobile/%E6%B1%9F%E8%8B%8F%E7%A7%BB%E5%8A%A8IPTV.txt
+```
+
+影视仓等播放器优先使用 M3U；如果 GitHub Raw 加载失败，可切换到 jsDelivr 备用地址。
+
 ## 数据来源
 
 清单由内网 `iptv-clean` 服务生成：
