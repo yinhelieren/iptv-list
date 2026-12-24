@@ -20,7 +20,8 @@ $logFile = Join-Path $logDir ("update-{0}.log" -f (Get-Date -Format 'yyyyMMdd'))
 
 function Write-Log {
     param([string]$Message)
-    $line = "[{0}] {1}" -f (Get-Date -Format 'yyyy-MM-dd HH:mm:ss'), $Message
+    $safeMessage = $Message -replace '192\.168\.\d+\.\d+', 'NAS_IP'
+    $line = "[{0}] {1}" -f (Get-Date -Format 'yyyy-MM-dd HH:mm:ss'), $safeMessage
     Add-Content -LiteralPath $logFile -Value $line -Encoding UTF8
     Write-Host $line
 }
