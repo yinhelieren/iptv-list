@@ -23,7 +23,6 @@ CCTV-5,http://ott.mobaibox.com/PLTV/3/224/3221228179/index.m3u8
 CCTV-5,http://223.110.247.231:6610/gitv/live1/G_CCTV-5-4K264/G_CCTV-5-4K264/1.m3u8
 CCTV-5+,http://223.110.247.231:6610/cntv/live1/hdcctv05plus/hdcctv05plus/1.m3u8
 CCTV-5+,http://ott.mobaibox.com/PLTV/3/224/3221227502/index.m3u8
-CCTV-5+,http://ott.mobaibox.com/PLTV/3/224/3221228176/index.m3u8
 CCTV-6,http://223.110.247.231:6610/cntv/live1/cctv-6/cctv-6/1.m3u8
 CCTV-6,http://ott.mobaibox.com/PLTV/3/224/3221228516/index.m3u8
 CCTV-6,http://ott.mobaibox.com/PLTV/3/224/3221228123/index.m3u8
@@ -54,6 +53,7 @@ CCTV-15,http://223.110.247.231:6610/cntv/live1/n-cctv-15/n-cctv-15/1.m3u8
 CCTV-15,http://ott.mobaibox.com/PLTV/3/224/3221228622/index.m3u8
 CCTV-16,http://223.110.247.231:6610/cntv/live1/HD-8000k-1080P-cctv16/HD-8000k-1080P-cctv16/1.m3u8
 CCTV-16,http://ott.mobaibox.com/PLTV/4/224/3221228112/index.m3u8
+CCTV-16,http://ott.mobaibox.com/PLTV/3/224/3221228176/index.m3u8
 CCTV-16,http://ott.mobaibox.com/PLTV/3/224/3221228314/index.m3u8
 CCTV-16,http://ott.mobaibox.com/PLTV/3/224/3221228959/index.m3u8
 CCTV-16,http://ott.mobaibox.com/PLTV/3/224/3221228112/index.m3u8
@@ -335,7 +335,7 @@ QQ音乐台,http://ott.mobaibox.com/PLTV/4/224/3221228641/index.m3u8
 怀旧MTV,http://ott.mobaibox.com/PLTV/4/224/3221228815/index.m3u8
 风云音乐,http://ott.mobaibox.com/PLTV/3/224/3221228665/index.m3u8
 风云音乐,http://223.110.247.231:6610/gitv/live1/G_FENGYUNYY-CQ/G_FENGYUNYY-CQ/1.m3u8
-音乐频道,https://nklive1.nbs.cn/hls/3c38d3ba-ee74-4b93-933c-da8e1e5418fa/index.m3u8
+音乐台,https://nklive1.nbs.cn/hls/3c38d3ba-ee74-4b93-933c-da8e1e5418fa/index.m3u8
 国际,#genre#
 CGTN Documentary,https://english-livebkali.cgtn.com/live/doccgtn.m3u8
 China Travel,https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
@@ -359,10 +359,6 @@ China Travel,https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287
 江苏体育休闲,http://223.110.247.231:6610/gitv/live1/G_JSTY/G_JSTY/1.m3u8
 江苏体育休闲,http://ott.mobaibox.com/PLTV/3/224/3221225935/index.m3u8
 江苏体育休闲,http://ott.mobaibox.com/PLTV/3/224/3221228746/index.m3u8
-南京十八生活,https://nklive2.nbs.cn/hls/5ebd57e4-805b-4afa-a3db-17869e66fd13/index.m3u8
-南京十八生活,http://ott.mobaibox.com/PLTV/3/224/3221227178/index.m3u8
-南京十八生活,http://ott.mobaibox.com/PLTV/4/224/3221227178/index.m3u8
-南京十八生活,http://223.110.247.231:6610/gitv/live1/G_NJSB/G_NJSB/1.m3u8
 南京少儿,http://ott.mobaibox.com/PLTV/4/224/3221227733/index.m3u8
 南京影视,http://ott.mobaibox.com/PLTV/4/224/3221227719/index.m3u8
 南京教科,http://ott.mobaibox.com/PLTV/3/224/3221227194/index.m3u8
@@ -375,6 +371,10 @@ China Travel,https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287
 南京新闻综合,https://nklive1.nbs.cn/hls/0070b6da-9498-4a82-b76d-814dc663c686/index.m3u8
 南京新闻综合,http://ott.mobaibox.com/PLTV/3/224/3221227213/index.m3u8
 南京新闻综合,http://223.110.247.231:6610/gitv/live1/G_NJXW/G_NJXW/1.m3u8
+南京十八•生活,https://nklive2.nbs.cn/hls/5ebd57e4-805b-4afa-a3db-17869e66fd13/index.m3u8
+南京十八•生活,http://ott.mobaibox.com/PLTV/3/224/3221227178/index.m3u8
+南京十八•生活,http://ott.mobaibox.com/PLTV/4/224/3221227178/index.m3u8
+南京十八•生活,http://223.110.247.231:6610/gitv/live1/G_NJSB/G_NJSB/1.m3u8
 无锡新闻综合,http://ott.mobaibox.com/PLTV/3/224/3221228853/index.m3u8
 无锡新闻综合,http://ott.mobaibox.com/PLTV/3/224/3221228103/index.m3u8
 无锡新闻综合,http://223.110.247.231:6610/cntv/live1/JSGD-GW-SMS-wuxixinwen/JSGD-GW-SMS-wuxixinwen/1.m3u8
@@ -496,24 +496,23 @@ China Travel,https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287
 山东教育,http://223.110.247.231:6610/cntv/live1/n-shandongjy/n-shandongjy/1.m3u8
 河南地方,#genre#
 洛阳新闻综合,https://live.lytv.com.cn/live/LYTV1.m3u8
-洛阳文旅,https://live.lytv.com.cn/live/LYTV3.m3u8
 福建地方,#genre#
 宁德文化旅游,https://live.0593tv.cn/live/d1znvar7tabf.m3u8
-宁德新闻综合,https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=01861eaf1798094489
+宁德新闻综合,https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=0f208fb71798181791
 宁德新闻综合,https://live.0593tv.cn/live/aedcnbnyl2jd.m3u8
 德化电视台,https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
 晋江电视台,https://live.ijjnews.com/jjtv/sd/live.m3u8
-泉州新闻综合,https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=af656a1a1798094489
+泉州新闻综合,https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=62ae7a7a1798181791
 石狮新闻综合,https://live-new.chinashishi.net/SSTV/sd/live.m3u8
 福州少儿,https://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 福州生活,https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 福州综合,https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
-莆田新闻综合,https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=ea298d0e1798094489
-三明综合,https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=1048e1851798094489
-南平综合,https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=feadd02a1798094489
-平潭综合,https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=9d90b68e1798094489
-漳州新闻综合,https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=a952284b1798094489
-龙岩综合,https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=3e3d898a1798094489
+莆田新闻综合,https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=b18558f21798181791
+三明综合,https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=85e793e51798181791
+南平综合,https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=e13770aa1798181791
+平潭综合,https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=8806651d1798181791
+漳州新闻综合,https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=6a31048a1798181791
+龙岩综合,https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=d1fa16531798181791
 四川地方,#genre#
 达州文化生活,https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
 青海地方,#genre#

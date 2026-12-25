@@ -57,10 +57,6 @@ http://223.110.247.231:6610/gitv/live1/G_CCTV-5-4K264/G_CCTV-5-4K264/1.m3u8
 http://223.110.247.231:6610/cntv/live1/hdcctv05plus/hdcctv05plus/1.m3u8
 #EXTINF:-1 tvg-id="CCTV5+体育赛事" tvg-name="CCTV5+体育赛事" group-title="央视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",CCTV-5+ [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227502/index.m3u8
-#EXTINF:-1 tvg-id="CCTV5+体育赛事" tvg-name="CCTV5+体育赛事" group-title="央视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-5+ [1080P]
-http://ott.mobaibox.com/PLTV/3/224/3221228176/index.m3u8
-#EXTINF:-1 tvg-id="CCTV5+体育赛事" tvg-name="CCTV5+体育赛事" group-title="央视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",CCTV-5+ [1080P]
-http://ott.mobaibox.com/PLTV/3/224/3221228176/index.m3u8
 #EXTINF:-1 tvg-id="CCTV6电影" tvg-name="CCTV6电影" group-title="央视" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/cntv/lookback/cctv-6/cctv-6?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-6 [1080P]
 http://223.110.247.231:6610/cntv/live1/cctv-6/cctv-6/1.m3u8
 #EXTINF:-1 tvg-id="CCTV6电影" tvg-name="CCTV6电影" group-title="央视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",CCTV-6 [1080P]
@@ -139,10 +135,14 @@ http://ott.mobaibox.com/PLTV/3/224/3221228622/index.m3u8
 http://223.110.247.231:6610/cntv/live1/HD-8000k-1080P-cctv16/HD-8000k-1080P-cctv16/1.m3u8
 #EXTINF:-1 tvg-id="CCTV16奥林匹克" tvg-name="CCTV16奥林匹克" group-title="央视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",CCTV-16 [1080P]
 http://ott.mobaibox.com/PLTV/4/224/3221228112/index.m3u8
+#EXTINF:-1 tvg-id="CCTV5+体育赛事" tvg-name="CCTV5+体育赛事" group-title="央视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-16 [1080P]
+http://ott.mobaibox.com/PLTV/3/224/3221228176/index.m3u8
 #EXTINF:-1 tvg-id="CCTV16奥林匹克" tvg-name="CCTV16奥林匹克" group-title="央视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-16 [2160P+]
 http://ott.mobaibox.com/PLTV/3/224/3221228314/index.m3u8
-#EXTINF:-1 tvg-id="CCTV16奥林匹克" tvg-name="CCTV16奥林匹克" group-title="央视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",CCTV-16 [2160P+]
+#EXTINF:-1 tvg-id="CCTV16奥林匹克" tvg-name="CCTV16奥林匹克" group-title="央视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",CCTV-16 [未验证]
 http://ott.mobaibox.com/PLTV/3/224/3221228959/index.m3u8
+#EXTINF:-1 tvg-id="CCTV5+体育赛事" tvg-name="CCTV5+体育赛事" group-title="央视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",CCTV-16 [1080P]
+http://ott.mobaibox.com/PLTV/3/224/3221228176/index.m3u8
 #EXTINF:-1 tvg-id="CCTV16奥林匹克" tvg-name="CCTV16奥林匹克" tvg-logo="https://ghproxy.cc/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV16.png" group-title="央视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",CCTV-16 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221228112/index.m3u8
 #EXTINF:-1 tvg-id="CCTV16奥林匹克" tvg-name="CCTV16奥林匹克" group-title="央视" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/G_CCTV-16-4K/G_CCTV-16-4K?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-16 [2160P+]
@@ -249,7 +249,7 @@ http://223.110.247.231:6610/gitv/live1/G_BEIJING-4K/G_BEIJING-4K/1.m3u8
 http://223.110.247.231:6610/cntv/live1/n-dongfangstv/n-dongfangstv/1.m3u8
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",东方卫视 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227511/index.m3u8
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",东方卫视 [未验证]
+#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",东方卫视 [2160P+]
 http://ott.mobaibox.com/PLTV/3/224/3221228936/index.m3u8
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",东方卫视 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227511/index.m3u8
@@ -303,7 +303,7 @@ http://ott.mobaibox.com/PLTV/3/224/3221227514/index.m3u8
 http://223.110.247.231:6610/cntv/live1/HD-2500k-1080P-hunanstv/HD-2500k-1080P-hunanstv/1.m3u8
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",湖南卫视 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227482/index.m3u8
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",湖南卫视 [2160P+]
+#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",湖南卫视 [未验证]
 http://ott.mobaibox.com/PLTV/3/224/3221228939/index.m3u8
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",湖南卫视 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227482/index.m3u8
@@ -353,7 +353,7 @@ http://223.110.247.231:6610/gitv/live1/G_JIANGSU-4K/G_JIANGSU-4K/1.m3u8
 http://223.110.247.231:6610/cntv/live1/HD-2500k-1080P-zhejiangstv/HD-2500k-1080P-zhejiangstv/1.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",浙江卫视 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227491/index.m3u8
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",浙江卫视 [2160P+]
+#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",浙江卫视 [未验证]
 http://ott.mobaibox.com/PLTV/3/224/3221228916/index.m3u8
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",浙江卫视 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227491/index.m3u8
@@ -397,13 +397,13 @@ http://ott.mobaibox.com/PLTV/4/224/3221225786/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227559/index.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="卫视" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/G_NEIMENGGU/G_NEIMENGGU?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",内蒙古卫视 [1080P]
 http://223.110.247.231:6610/gitv/live1/G_NEIMENGGU/G_NEIMENGGU/1.m3u8
-#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",内蒙古卫视 [1080P]
+#EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",内蒙古卫视 [未验证]
 http://ott.mobaibox.com/PLTV/3/224/3221229010/index.m3u8
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",内蒙古卫视 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227557/index.m3u8
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="卫视" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/cntv/lookback/n-shanxi1stv/n-shanxi1stv?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",陕西卫视 [1080P]
 http://223.110.247.231:6610/cntv/live1/n-shanxi1stv/n-shanxi1stv/1.m3u8
-#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",陕西卫视 [1080P]
+#EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",陕西卫视 [未验证]
 http://ott.mobaibox.com/PLTV/3/224/3221228952/index.m3u8
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",陕西卫视 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227583/index.m3u8
@@ -457,7 +457,7 @@ http://223.110.247.231:6610/gitv/live1/G_SHENZHEN-4K/G_SHENZHEN-4K/1.m3u8
 http://223.110.247.231:6610/cntv/live1/n-sichuanstv/n-sichuanstv/1.m3u8
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="卫视" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",四川卫视 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221228171/index.m3u8
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",四川卫视 [2160P+]
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",四川卫视 [未验证]
 http://ott.mobaibox.com/PLTV/3/224/3221228986/index.m3u8
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",四川卫视 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227556/index.m3u8
@@ -473,7 +473,7 @@ http://ott.mobaibox.com/PLTV/3/224/3221227554/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227554/index.m3u8
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="卫视" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/G_XIZANG/G_XIZANG?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",西藏卫视 [1080P]
 http://223.110.247.231:6610/gitv/live1/G_XIZANG/G_XIZANG/1.m3u8
-#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",西藏卫视 [未验证]
+#EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",西藏卫视 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221229007/index.m3u8
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" group-title="卫视" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",西藏卫视 [576P]
 http://ott.mobaibox.com/PLTV/3/224/3221227562/index.m3u8
@@ -535,7 +535,7 @@ http://ott.mobaibox.com/PLTV/3/224/3221227615/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227615/index.m3u8
 #EXTINF:-1 tvg-id="精品体育" tvg-name="精品体育" group-title="体育" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-65/GITV-JS-65?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",精品体育 [1080P]
 http://223.110.247.231:6610/gitv/live1/GITV-JS-65/GITV-JS-65/1.m3u8
-#EXTINF:-1 tvg-id="亲子玩具" tvg-name="亲子玩具" group-title="少儿动画" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-21/GITV-JS-21?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",亲子玩具 [未验证]
+#EXTINF:-1 tvg-id="亲子玩具" tvg-name="亲子玩具" group-title="少儿动画" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-21/GITV-JS-21?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",亲子玩具 [1080P]
 http://223.110.247.231:6610/gitv/live1/GITV-JS-21/GITV-JS-21/1.m3u8
 #EXTINF:-1 tvg-id="江苏优漫卡通" tvg-name="江苏优漫卡通" group-title="少儿动画" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",优漫卡通 [576P]
 http://ott.mobaibox.com/PLTV/3/224/3221227577/index.m3u8
@@ -587,7 +587,7 @@ http://ott.mobaibox.com/PLTV/3/224/3221227603/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227603/index.m3u8
 #EXTINF:-1 tvg-id="军旅剧场" tvg-name="军旅剧场" group-title="影视剧场" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",军旅剧场 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227603/index.m3u8
-#EXTINF:-1 tvg-id="军旅剧场" tvg-name="军旅剧场" group-title="影视剧场" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-53/GITV-JS-53?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",军旅剧场 [1080P]
+#EXTINF:-1 tvg-id="军旅剧场" tvg-name="军旅剧场" group-title="影视剧场" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-53/GITV-JS-53?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",军旅剧场 [未验证]
 http://223.110.247.231:6610/gitv/live1/GITV-JS-53/GITV-JS-53/1.m3u8
 #EXTINF:-1 tvg-id="动作电影" tvg-name="动作电影" group-title="影视剧场" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",动作电影 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227606/index.m3u8
@@ -609,7 +609,7 @@ http://ott.mobaibox.com/PLTV/3/224/3221227600/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227600/index.m3u8
 #EXTINF:-1 tvg-id="家庭剧场" tvg-name="家庭剧场" group-title="影视剧场" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",家庭剧场 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227600/index.m3u8
-#EXTINF:-1 tvg-id="家庭剧场" tvg-name="家庭剧场" group-title="影视剧场" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-54/GITV-JS-54?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",家庭剧场 [1080P]
+#EXTINF:-1 tvg-id="家庭剧场" tvg-name="家庭剧场" group-title="影视剧场" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-54/GITV-JS-54?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",家庭剧场 [未验证]
 http://223.110.247.231:6610/gitv/live1/GITV-JS-54/GITV-JS-54/1.m3u8
 #EXTINF:-1 tvg-id="影视剧场" tvg-name="影视剧场" group-title="影视剧场" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-1/GITV-JS-1?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",影视剧场 [未验证]
 http://223.110.247.231:6610/gitv/live1/GITV-JS-1/GITV-JS-1/1.m3u8
@@ -665,7 +665,7 @@ http://223.110.247.231:6610/gitv/live1/GITV-JS-57/GITV-JS-57/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227579/index.m3u8
 #EXTINF:-1 tvg-id="精品纪录" tvg-name="精品纪录" group-title="影视剧场" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-64/GITV-JS-64?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",精品纪录 [1080P]
 http://223.110.247.231:6610/gitv/live1/GITV-JS-64/GITV-JS-64/1.m3u8
-#EXTINF:-1 tvg-id="请回答1988" tvg-name="请回答1988" group-title="影视剧场" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-50/GITV-JS-50?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",请回答1988 [未验证]
+#EXTINF:-1 tvg-id="请回答1988" tvg-name="请回答1988" group-title="影视剧场" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-50/GITV-JS-50?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",请回答1988 [1080P]
 http://223.110.247.231:6610/gitv/live1/GITV-JS-50/GITV-JS-50/1.m3u8
 #EXTINF:-1 tvg-id="谍战大剧" tvg-name="谍战大剧" group-title="影视剧场" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",谍战大剧 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227541/index.m3u8
@@ -733,7 +733,7 @@ http://ott.mobaibox.com/PLTV/3/224/3221227527/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227527/index.m3u8
 #EXTINF:-1 tvg-id="潮妈辣婆" tvg-name="潮妈辣婆" group-title="纪录生活" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",潮妈辣婆 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227527/index.m3u8
-#EXTINF:-1 tvg-id="潮妈辣婆" tvg-name="潮妈辣婆" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-66/GITV-JS-66?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",潮妈辣婆 [未验证]
+#EXTINF:-1 tvg-id="潮妈辣婆" tvg-name="潮妈辣婆" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-66/GITV-JS-66?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",潮妈辣婆 [720P]
 http://223.110.247.231:6610/gitv/live1/GITV-JS-66/GITV-JS-66/1.m3u8
 #EXTINF:-1 tvg-id="纪实科教" tvg-name="纪实科教" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/cntv/lookback/HD-8000k-1080P-beijingjishi/HD-8000k-1080P-beijingjishi?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",纪实科教 [1080P]
 http://223.110.247.231:6610/cntv/live1/HD-8000k-1080P-beijingjishi/HD-8000k-1080P-beijingjishi/1.m3u8
@@ -747,7 +747,7 @@ http://ott.mobaibox.com/PLTV/3/224/3221227530/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227530/index.m3u8
 #EXTINF:-1 tvg-id="中国功夫" tvg-name="中国功夫" group-title="纪录生活" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",中国功夫 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227530/index.m3u8
-#EXTINF:-1 tvg-id="中国功夫" tvg-name="中国功夫" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-60/GITV-JS-60?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",中国功夫 [1080P]
+#EXTINF:-1 tvg-id="中国功夫" tvg-name="中国功夫" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-60/GITV-JS-60?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",中国功夫 [未验证]
 http://223.110.247.231:6610/gitv/live1/GITV-JS-60/GITV-JS-60/1.m3u8
 #EXTINF:-1 tvg-id="掌上财金" tvg-name="掌上财金" group-title="纪录生活" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",掌上财金 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221229068/index.m3u8
@@ -781,11 +781,11 @@ http://ott.mobaibox.com/PLTV/3/224/3221227512/index.m3u8
 http://223.110.247.231:6610/gitv/live1/GITV-JS-56/GITV-JS-56/1.m3u8
 #EXTINF:-1 tvg-id="热门综艺" tvg-name="热门综艺" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-16/GITV-JS-16?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",热门综艺 [未验证]
 http://223.110.247.231:6610/gitv/live1/GITV-JS-16/GITV-JS-16/1.m3u8
-#EXTINF:-1 tvg-id="金牌综艺" tvg-name="金牌综艺" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-61/GITV-JS-61?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",金牌综艺 [未验证]
+#EXTINF:-1 tvg-id="金牌综艺" tvg-name="金牌综艺" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-61/GITV-JS-61?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",金牌综艺 [1080P]
 http://223.110.247.231:6610/gitv/live1/GITV-JS-61/GITV-JS-61/1.m3u8
 #EXTINF:-1 tvg-id="地方戏曲" tvg-name="地方戏曲" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-GG-3/GITV-GG-3?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",地方戏曲 [1080P]
 http://223.110.247.231:6610/gitv/live1/GITV-GG-3/GITV-GG-3/1.m3u8
-#EXTINF:-1 tvg-id="戏曲音乐" tvg-name="戏曲音乐" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-23/GITV-JS-23?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",戏曲音乐 [未验证]
+#EXTINF:-1 tvg-id="戏曲音乐" tvg-name="戏曲音乐" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-23/GITV-JS-23?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",戏曲音乐 [720P]
 http://223.110.247.231:6610/gitv/live1/GITV-JS-23/GITV-JS-23/1.m3u8
 #EXTINF:-1 tvg-id="精品萌宠" tvg-name="精品萌宠" group-title="纪录生活" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",精品萌宠 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221228430/index.m3u8
@@ -793,7 +793,7 @@ http://ott.mobaibox.com/PLTV/3/224/3221228430/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228430/index.m3u8
 #EXTINF:-1 tvg-id="精品萌宠" tvg-name="精品萌宠" group-title="纪录生活" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",精品萌宠 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221228430/index.m3u8
-#EXTINF:-1 tvg-id="美食美味" tvg-name="美食美味" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-17/GITV-JS-17?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",美食美味 [1080P]
+#EXTINF:-1 tvg-id="美食美味" tvg-name="美食美味" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-17/GITV-JS-17?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",美食美味 [未验证]
 http://223.110.247.231:6610/gitv/live1/GITV-JS-17/GITV-JS-17/1.m3u8
 #EXTINF:-1 tvg-id="梨园经典荟萃" tvg-name="梨园经典荟萃" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/cntv/lookback/COSHD-4000k-1080P-lyjdhc/COSHD-4000k-1080P-lyjdhc?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",梨园经典荟萃 [1080P]
 http://223.110.247.231:6610/cntv/live1/COSHD-4000k-1080P-lyjdhc/COSHD-4000k-1080P-lyjdhc/1.m3u8
@@ -813,7 +813,7 @@ http://ott.mobaibox.com/PLTV/3/224/3221228680/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228680/index.m3u8
 #EXTINF:-1 tvg-id="世界地理" tvg-name="世界地理" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/G_SHIJIEDL-CQ/G_SHIJIEDL-CQ?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",世界地理 [1080P]
 http://223.110.247.231:6610/gitv/live1/G_SHIJIEDL-CQ/G_SHIJIEDL-CQ/1.m3u8
-#EXTINF:-1 tvg-id="动物世界" tvg-name="动物世界" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-19/GITV-JS-19?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",动物世界 [未验证]
+#EXTINF:-1 tvg-id="动物世界" tvg-name="动物世界" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-19/GITV-JS-19?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",动物世界 [1080P]
 http://223.110.247.231:6610/gitv/live1/GITV-JS-19/GITV-JS-19/1.m3u8
 #EXTINF:-1 tvg-id="金鹰纪实" tvg-name="金鹰纪实" group-title="纪录生活" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/cntv/lookback/SD-4000k-576P-jinyingjs/SD-4000k-576P-jinyingjs?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",金鹰纪实 [1080P]
 http://223.110.247.231:6610/cntv/live1/SD-4000k-576P-jinyingjs/SD-4000k-576P-jinyingjs/1.m3u8
@@ -869,7 +869,7 @@ http://ott.mobaibox.com/PLTV/3/224/3221228665/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228665/index.m3u8
 #EXTINF:-1 tvg-id="风云音乐" tvg-name="风云音乐" group-title="广播电台" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/G_FENGYUNYY-CQ/G_FENGYUNYY-CQ?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",风云音乐 [1080P]
 http://223.110.247.231:6610/gitv/live1/G_FENGYUNYY-CQ/G_FENGYUNYY-CQ/1.m3u8
-#EXTINF:-1 tvg-id="音乐台" tvg-name="音乐台" group-title="广播电台" catchup="none",音乐频道 [720P]
+#EXTINF:-1 tvg-id="音乐台" tvg-name="音乐台" group-title="广播电台" catchup="none",音乐台 [720P]
 https://nklive1.nbs.cn/hls/3c38d3ba-ee74-4b93-933c-da8e1e5418fa/index.m3u8
 #EXTINF:-1 tvg-id="CGTN Documentary" tvg-name="CGTN Documentary" group-title="国际" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",CGTN Documentary [1080P]
 https://english-livebkali.cgtn.com/live/doccgtn.m3u8
@@ -893,7 +893,7 @@ http://ott.mobaibox.com/PLTV/3/224/3221225937/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228728/index.m3u8
 #EXTINF:-1 tvg-id="江苏教育" tvg-name="江苏教育" group-title="江苏地方" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/G_JSJY/G_JSJY?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",江苏教育 [576P]
 http://223.110.247.231:6610/gitv/live1/G_JSJY/G_JSJY/1.m3u8
-#EXTINF:-1 tvg-id="江苏教育" tvg-name="江苏教育" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",江苏教育 [1080P]
+#EXTINF:-1 tvg-id="江苏教育" tvg-name="江苏教育" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",江苏教育 [未验证]
 http://ott.mobaibox.com/PLTV/3/224/3221229034/index.m3u8
 #EXTINF:-1 tvg-id="江苏教育" tvg-name="江苏教育" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",江苏教育 [576P]
 http://ott.mobaibox.com/PLTV/3/224/3221225923/index.m3u8
@@ -923,17 +923,9 @@ http://ott.mobaibox.com/PLTV/3/224/3221225935/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221225935/index.m3u8
 #EXTINF:-1 tvg-id="江苏体育•休闲" tvg-name="江苏体育•休闲" tvg-logo="https://gh-proxy.com/raw.githubusercontent.com/dxdragon/IPTV/main/logo/江苏体育休闲.png" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",江苏体育休闲 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221228746/index.m3u8
-#EXTINF:-1 tvg-id="南京十八·生活" tvg-name="南京十八·生活" group-title="江苏地方" catchup="none",南京十八生活 [720P]
-https://nklive2.nbs.cn/hls/5ebd57e4-805b-4afa-a3db-17869e66fd13/index.m3u8
-#EXTINF:-1 tvg-id="南京十八·生活" tvg-name="南京十八·生活" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",南京十八生活 [1080P]
-http://ott.mobaibox.com/PLTV/3/224/3221227178/index.m3u8
-#EXTINF:-1 tvg-id="南京十八•生活" tvg-name="南京十八•生活" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",南京十八生活 [1080P]
-http://ott.mobaibox.com/PLTV/4/224/3221227178/index.m3u8
-#EXTINF:-1 tvg-id="南京十八·生活" tvg-name="南京十八·生活" group-title="江苏地方" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/G_NJSB/G_NJSB?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",南京十八生活 [1080P]
-http://223.110.247.231:6610/gitv/live1/G_NJSB/G_NJSB/1.m3u8
 #EXTINF:-1 tvg-id="南京少儿" tvg-name="南京少儿" tvg-logo="https://gh-proxy.com/raw.githubusercontent.com/dxdragon/IPTV/main/logo/南京少儿.png" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",南京少儿 [1080P]
 http://ott.mobaibox.com/PLTV/4/224/3221227733/index.m3u8
-#EXTINF:-1 tvg-id="南京影视" tvg-name="南京影视" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",南京影视 [1080P]
+#EXTINF:-1 tvg-id="南京影视" tvg-name="南京影视" tvg-logo="https://gh-proxy.com/raw.githubusercontent.com/dxdragon/IPTV/main/logo/南京影视.png" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",南京影视 [1080P]
 http://ott.mobaibox.com/PLTV/4/224/3221227719/index.m3u8
 #EXTINF:-1 tvg-id="南京教科" tvg-name="南京教科" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",南京教科 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227194/index.m3u8
@@ -961,6 +953,14 @@ http://ott.mobaibox.com/PLTV/3/224/3221227213/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221227213/index.m3u8
 #EXTINF:-1 tvg-id="南京新闻综合" tvg-name="南京新闻综合" group-title="江苏地方" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/G_NJXW/G_NJXW?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",南京新闻综合 [1080P]
 http://223.110.247.231:6610/gitv/live1/G_NJXW/G_NJXW/1.m3u8
+#EXTINF:-1 tvg-id="南京十八·生活" tvg-name="南京十八·生活" group-title="江苏地方" catchup="none",南京十八•生活 [720P]
+https://nklive2.nbs.cn/hls/5ebd57e4-805b-4afa-a3db-17869e66fd13/index.m3u8
+#EXTINF:-1 tvg-id="南京十八·生活" tvg-name="南京十八·生活" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",南京十八•生活 [1080P]
+http://ott.mobaibox.com/PLTV/3/224/3221227178/index.m3u8
+#EXTINF:-1 tvg-id="南京十八•生活" tvg-name="南京十八•生活" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",南京十八•生活 [1080P]
+http://ott.mobaibox.com/PLTV/4/224/3221227178/index.m3u8
+#EXTINF:-1 tvg-id="南京十八·生活" tvg-name="南京十八·生活" group-title="江苏地方" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/G_NJSB/G_NJSB?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",南京十八•生活 [1080P]
+http://223.110.247.231:6610/gitv/live1/G_NJSB/G_NJSB/1.m3u8
 #EXTINF:-1 tvg-id="无锡新闻综合" tvg-name="无锡新闻综合" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",无锡新闻综合 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221228853/index.m3u8
 #EXTINF:-1 tvg-id="无锡新闻综合" tvg-name="无锡新闻综合" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",无锡新闻综合 [1080P]
@@ -973,7 +973,7 @@ http://ott.mobaibox.com/PLTV/1/224/3221228914/index.m3u8
 http://223.110.247.231:6610/cntv/live1/JSGD-GW-SMS-wuxidushi/JSGD-GW-SMS-wuxidushi/1.m3u8
 #EXTINF:-1 tvg-id="徐州公共频道" tvg-name="徐州公共频道" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",徐州公共频道 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221225951/index.m3u8
-#EXTINF:-1 tvg-id="徐州影视文旅" tvg-name="徐州影视文旅" group-title="江苏地方" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/cntv/lookback/xzwyys/xzwyys?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",徐州影视文旅 [1080P]
+#EXTINF:-1 tvg-id="徐州影视文旅" tvg-name="徐州影视文旅" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",徐州影视文旅 [1080P]
 http://223.110.247.231:6610/cntv/live1/xzwyys/xzwyys/1.m3u8
 #EXTINF:-1 tvg-id="徐州文艺影视" tvg-name="徐州文艺影视" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",徐州文艺影视 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221225949/index.m3u8
@@ -997,13 +997,13 @@ http://223.110.247.231:6610/cntv/live1/xzpxzy/xzpxzy/1.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221225947/index.m3u8
 #EXTINF:-1 tvg-id="徐州经济生活" tvg-name="徐州经济生活" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",徐州经济生活 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221225947/index.m3u8
-#EXTINF:-1 tvg-id="徐州经济生活" tvg-name="徐州经济生活" group-title="江苏地方" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/cntv/lookback/xzjjsh/xzjjsh?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",徐州经济生活 [1080P]
+#EXTINF:-1 tvg-id="徐州经济生活" tvg-name="徐州经济生活" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",徐州经济生活 [1080P]
 http://223.110.247.231:6610/cntv/live1/xzjjsh/xzjjsh/1.m3u8
 #EXTINF:-1 tvg-id="徐州贾汪旅游频道" tvg-name="徐州贾汪旅游频道" group-title="江苏地方" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/G_XUZHOUJWLY/G_XUZHOUJWLY?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",徐州贾汪旅游频道 [576P]
 http://223.110.247.231:6610/gitv/live1/G_XUZHOUJWLY/G_XUZHOUJWLY/1.m3u8
 #EXTINF:-1 tvg-id="徐州贾汪频道" tvg-name="徐州贾汪频道" group-title="江苏地方" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/G_XUZHOUJW/G_XUZHOUJW?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",徐州贾汪频道 [576P]
 http://223.110.247.231:6610/gitv/live1/G_XUZHOUJW/G_XUZHOUJW/1.m3u8
-#EXTINF:-1 tvg-id="常州公共" tvg-name="常州公共" tvg-logo="https://gh-proxy.com/raw.githubusercontent.com/dxdragon/IPTV/main/logo/常州公共.png" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",常州公共 [1080P]
+#EXTINF:-1 tvg-id="常州公共" tvg-name="常州公共" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",常州公共 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227905/index.m3u8
 #EXTINF:-1 tvg-id="常州新闻" tvg-name="常州新闻" group-title="江苏地方" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/cntv/lookback/jsczxinwen/jsczxinwen?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",常州新闻 [1080P]
 http://223.110.247.231:6610/cntv/live1/jsczxinwen/jsczxinwen/1.m3u8
@@ -1019,7 +1019,7 @@ http://ott.mobaibox.com/PLTV/3/224/3221227902/index.m3u8
 http://223.110.247.231:6610/cntv/live1/jsczshenghuo/jsczshenghuo/1.m3u8
 #EXTINF:-1 tvg-id="常州都市" tvg-name="常州都市" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",常州都市 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227755/index.m3u8
-#EXTINF:-1 tvg-id="常州都市" tvg-name="常州都市" tvg-logo="https://gh-proxy.com/raw.githubusercontent.com/dxdragon/IPTV/main/logo/常州都市.png" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",常州都市 [1080P]
+#EXTINF:-1 tvg-id="常州都市" tvg-name="常州都市" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",常州都市 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227955/index.m3u8
 #EXTINF:-1 tvg-id="常州都市" tvg-name="常州都市" group-title="江苏地方" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/cntv/lookback/jsczdushi/jsczdushi?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",常州都市 [1080P]
 http://223.110.247.231:6610/cntv/live1/jsczdushi/jsczdushi/1.m3u8
@@ -1035,7 +1035,7 @@ http://223.110.247.231:6610/cntv/live1/jsntyitao/jsntyitao/1.m3u8
 http://223.110.247.231:6610/cntv/live1/jsntertao/jsntertao/1.m3u8
 #EXTINF:-1 tvg-id="南通公共崇川" tvg-name="南通公共崇川" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",南通公共崇川 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221228451/index.m3u8
-#EXTINF:-1 tvg-id="南通公共•崇川" tvg-name="南通公共•崇川" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",南通公共崇川 [1080P]
+#EXTINF:-1 tvg-id="南通公共•崇川" tvg-name="南通公共•崇川" tvg-logo="https://gh-proxy.com/raw.githubusercontent.com/dxdragon/IPTV/main/logo/南通公共崇川.png" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",南通公共崇川 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221228451/index.m3u8
 #EXTINF:-1 tvg-id="公共崇川" tvg-name="公共崇川" group-title="江苏地方" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/cntv/lookback/jsntsantao/jsntsantao?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",南通公共崇川 [1080P]
 http://223.110.247.231:6610/cntv/live1/jsntsantao/jsntsantao/1.m3u8
@@ -1107,11 +1107,11 @@ http://ott.mobaibox.com/PLTV/3/224/3221228323/index.m3u8
 http://ott.mobaibox.com/PLTV/3/224/3221228323/index.m3u8
 #EXTINF:-1 tvg-id="镇江二套" tvg-name="镇江二套" group-title="江苏地方" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/G_ZHENJIANGTV-2/G_ZHENJIANGTV-2?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",镇江二套 [1080P]
 http://223.110.247.231:6610/gitv/live1/G_ZHENJIANGTV-2/G_ZHENJIANGTV-2/1.m3u8
-#EXTINF:-1 tvg-id="镇江城市资讯" tvg-name="镇江城市资讯" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",镇江城市资讯 [1080P]
+#EXTINF:-1 tvg-id="镇江城市资讯" tvg-name="镇江城市资讯" tvg-logo="https://gh-proxy.com/raw.githubusercontent.com/dxdragon/IPTV/main/logo/镇江3.png" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",镇江城市资讯 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221228208/index.m3u8
 #EXTINF:-1 tvg-id="镇江教育民生" tvg-name="镇江教育民生" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",镇江教育民生 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227325/index.m3u8
-#EXTINF:-1 tvg-id="镇江社会民生" tvg-name="镇江社会民生" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",镇江教育民生 [1080P]
+#EXTINF:-1 tvg-id="镇江社会民生" tvg-name="镇江社会民生" tvg-logo="https://gh-proxy.com/raw.githubusercontent.com/dxdragon/IPTV/main/logo/镇江2.png" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",镇江教育民生 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221227325/index.m3u8
 #EXTINF:-1 tvg-id="镇江新闻综合" tvg-name="镇江新闻综合" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",镇江新闻综合 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221228246/index.m3u8
@@ -1127,11 +1127,11 @@ http://223.110.247.231:6610/gitv/live1/G_TAIZHOUTV-3/G_TAIZHOUTV-3/1.m3u8
 http://223.110.247.231:6610/gitv/live1/G_TAIZHOUTV-2/G_TAIZHOUTV-2/1.m3u8
 #EXTINF:-1 tvg-id="泰州影视娱乐" tvg-name="泰州影视娱乐" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",泰州影视娱乐 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221228100/index.m3u8
-#EXTINF:-1 tvg-id="泰州公共频道" tvg-name="泰州公共频道" tvg-logo="https://gh-proxy.com/raw.githubusercontent.com/dxdragon/IPTV/main/logo/泰州3.png" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",泰州影视娱乐 [1080P]
+#EXTINF:-1 tvg-id="泰州公共频道" tvg-name="泰州公共频道" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",泰州影视娱乐 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221228100/index.m3u8
 #EXTINF:-1 tvg-id="泰州新闻综合" tvg-name="泰州新闻综合" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",泰州新闻综合 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221228209/index.m3u8
-#EXTINF:-1 tvg-id="泰州新闻综合" tvg-name="泰州新闻综合" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",泰州新闻综合 [1080P]
+#EXTINF:-1 tvg-id="泰州新闻综合" tvg-name="泰州新闻综合" tvg-logo="https://gh-proxy.com/raw.githubusercontent.com/dxdragon/IPTV/main/logo/泰州1.png" group-title="江苏地方" catchup="append" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",泰州新闻综合 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221228209/index.m3u8
 #EXTINF:-1 tvg-id="泰州经济生活" tvg-name="泰州经济生活" group-title="江苏地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",泰州经济生活 [1080P]
 http://ott.mobaibox.com/PLTV/3/224/3221228212/index.m3u8
@@ -1249,20 +1249,18 @@ http://223.110.247.231:6610/gitv/live1/G_YANGZHOUSH/G_YANGZHOUSH/1.m3u8
 http://223.110.247.231:6610/cntv/live1/n-shandongjy/n-shandongjy/1.m3u8
 #EXTINF:-1 tvg-id="洛阳新闻综合" tvg-name="洛阳新闻综合" group-title="河南地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",洛阳新闻综合 [1080P]
 https://live.lytv.com.cn/live/LYTV1.m3u8
-#EXTINF:-1 tvg-id="洛阳文旅" tvg-name="洛阳文旅" group-title="河南地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",洛阳文旅 [1080P]
-https://live.lytv.com.cn/live/LYTV3.m3u8
 #EXTINF:-1 tvg-id="宁德文化旅游" tvg-name="宁德文化旅游" group-title="福建地方" catchup="none",宁德文化旅游 [1080P]
 https://live.0593tv.cn/live/d1znvar7tabf.m3u8
 #EXTINF:-1 tvg-id="宁德新闻综合" tvg-name="宁德新闻综合" group-title="福建地方" catchup="none",宁德新闻综合 [1080P]
-https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=01861eaf1798094489
-#EXTINF:-1 tvg-id="宁德新闻综合" tvg-name="宁德新闻综合" group-title="福建地方" catchup="none",宁德新闻综合 [未验证]
+https://live4-fuyun.fjtv.net/hb_ndtv/sd/live.m3u8?_upt=0f208fb71798181791
+#EXTINF:-1 tvg-id="宁德新闻综合" tvg-name="宁德新闻综合" group-title="福建地方" catchup="none",宁德新闻综合 [1080P]
 https://live.0593tv.cn/live/aedcnbnyl2jd.m3u8
 #EXTINF:-1 tvg-id="德化电视台" tvg-name="德化电视台" group-title="福建地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",德化电视台 [1080P]
 https://play.cmptp.fjgdwl.com/live/63a563ec75764af588f3215b0afa2588.m3u8
 #EXTINF:-1 tvg-id="晋江电视台" tvg-name="晋江电视台" group-title="福建地方" catchup="none",晋江电视台 [1080P]
 https://live.ijjnews.com/jjtv/sd/live.m3u8
 #EXTINF:-1 tvg-id="泉州新闻综合" tvg-name="泉州新闻综合" group-title="福建地方" catchup="none",泉州新闻综合 [1080P]
-https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=af656a1a1798094489
+https://live4-fuyun.fjtv.net/hb_qztv/sd/live.m3u8?_upt=62ae7a7a1798181791
 #EXTINF:-1 tvg-id="石狮新闻综合" tvg-name="石狮新闻综合" group-title="福建地方" catchup="none",石狮新闻综合 [1080P]
 https://live-new.chinashishi.net/SSTV/sd/live.m3u8
 #EXTINF:-1 tvg-id="福州少儿" tvg-name="福州少儿" group-title="福建地方" catchup="none",福州少儿 [1080P]
@@ -1274,17 +1272,17 @@ https://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 #EXTINF:-1 tvg-id="福州综合" tvg-name="福州综合" group-title="福建地方" catchup="none",福州综合 [1080P]
 https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 #EXTINF:-1 tvg-id="莆田新闻综合" tvg-name="莆田新闻综合" group-title="福建地方" catchup="none",莆田新闻综合 [1080P]
-https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=ea298d0e1798094489
+https://live4-fuyun.fjtv.net/hb_puttv/sd/live.m3u8?_upt=b18558f21798181791
 #EXTINF:-1 tvg-id="三明综合" tvg-name="三明综合" group-title="福建地方" catchup="none",三明综合 [360P]
-https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=1048e1851798094489
+https://live4-fuyun.fjtv.net/hb_smtv/sd/live.m3u8?_upt=85e793e51798181791
 #EXTINF:-1 tvg-id="南平综合" tvg-name="南平综合" group-title="福建地方" catchup="none",南平综合 [1080P]
-https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=feadd02a1798094489
-#EXTINF:-1 tvg-id="平潭综合" tvg-name="平潭综合" group-title="福建地方" catchup="none",平潭综合 [1080P]
-https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=9d90b68e1798094489
+https://live4-fuyun.fjtv.net/hb_nptv/sd/live.m3u8?_upt=e13770aa1798181791
+#EXTINF:-1 tvg-id="平潭综合" tvg-name="平潭综合" group-title="福建地方" catchup="none",平潭综合 [360P]
+https://live4-fuyun.fjtv.net/hb_pttv/sd/live.m3u8?_upt=8806651d1798181791
 #EXTINF:-1 tvg-id="漳州新闻综合" tvg-name="漳州新闻综合" group-title="福建地方" catchup="none",漳州新闻综合 [720P]
-https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=a952284b1798094489
-#EXTINF:-1 tvg-id="龙岩综合" tvg-name="龙岩综合" group-title="福建地方" catchup="none",龙岩综合 [720P]
-https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=3e3d898a1798094489
+https://live4-fuyun.fjtv.net/hb_zztv/sd/live.m3u8?_upt=6a31048a1798181791
+#EXTINF:-1 tvg-id="龙岩综合" tvg-name="龙岩综合" group-title="福建地方" catchup="none",龙岩综合 [360P]
+https://live4-fuyun.fjtv.net/hb_lytv/sd/live.m3u8?_upt=d1fa16531798181791
 #EXTINF:-1 tvg-id="苏州文化生活" tvg-name="苏州文化生活" group-title="四川地方" catchup="append" catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}",达州文化生活 [1080P]
 https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
 #EXTINF:-1 tvg-id="格尔木新闻综合" tvg-name="格尔木新闻综合" group-title="青海地方" catchup="none",格尔木新闻综合 [1080P]
@@ -1343,7 +1341,7 @@ https://nklive2.nbs.cn/hls/aff6d607-073a-4b4b-ab42-2f65f2b9ac4c/index.m3u8
 https://video10.qtv.com.cn/sxt3/manifest.m3u8
 #EXTINF:-1 tvg-id="胶宁高架银川西路口" tvg-name="胶宁高架银川西路口" group-title="景观直播" catchup="none",胶宁高架银川西路口 [720P]
 https://video10.qtv.com.cn/sxt2/manifest.m3u8
-#EXTINF:-1 tvg-id="自然风景" tvg-name="自然风景" group-title="景观直播" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-18/GITV-JS-18?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",自然风景 [1080P]
+#EXTINF:-1 tvg-id="自然风景" tvg-name="自然风景" group-title="景观直播" catchup="default" catchup-days="7" catchup-source="http://223.110.247.231:6610/gitv/lookback/GITV-JS-18/GITV-JS-18?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",自然风景 [未验证]
 http://223.110.247.231:6610/gitv/live1/GITV-JS-18/GITV-JS-18/1.m3u8
 #EXTINF:-1 tvg-id="都江堰·优悠" tvg-name="都江堰·优悠" group-title="景观直播" catchup="none",都江堰·优悠 [720P]
 https://gcwbndali.v.myalicdn.com/gcwbnd/xiongmao15_2/index.m3u8
